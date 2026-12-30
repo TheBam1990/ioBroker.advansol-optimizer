@@ -93,19 +93,6 @@
         "pl": "Dodaje automatyzacje wydan, responsywna konfiguracje administratora i metadane repozytorium do publikacji ioBroker",
         "uk": "Додано автоматизацію релізів, адаптивну конфігурацію адміністратора та метадані репозиторію для публікації ioBroker",
         "zh-cn": "添加发布自动化、响应式管理配置以及用于 ioBroker 发布的仓库元数据"
-      },
-      "0.1.2": {
-        "en": "Updated package metadata for ioBroker adapter checker compatibility",
-        "de": "Aktualisierte Paket-Metadaten fuer die Kompatibilitaet mit dem ioBroker Adapter-Checker",
-        "ru": "Обновлены метаданные пакета для совместимости с ioBroker adapter checker",
-        "pt": "Metadados do pacote atualizados para compatibilidade com o ioBroker adapter checker",
-        "nl": "Pakketmetadata bijgewerkt voor compatibiliteit met de ioBroker adapter checker",
-        "fr": "Metadonnees du paquet mises a jour pour la compatibilite avec ioBroker adapter checker",
-        "it": "Metadati del pacchetto aggiornati per la compatibilita con ioBroker adapter checker",
-        "es": "Metadatos del paquete actualizados para compatibilidad con ioBroker adapter checker",
-        "pl": "Zaktualizowano metadane pakietu dla zgodnosci z ioBroker adapter checker",
-        "uk": "Оновлено метадані пакета для сумісності з ioBroker adapter checker",
-        "zh-cn": "更新软件包元数据以兼容 ioBroker adapter checker"
       }
     },
     "titleLang": {
